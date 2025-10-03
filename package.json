@@ -1,0 +1,26 @@
+{
+  "name": "chatgpt-github-mcp-local-bridge",
+  "version": "1.0.0",
+  "description": "Connect **ChatGPT** to the **official GitHub MCP server** by running it in Docker and exposing it via a small **Node.js HTTP/SSE bridge** through **ngrok**.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/bridge.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avivshaked/ChatGPT-Github-MCP-Local-Bridge.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/avivshaked/ChatGPT-Github-MCP-Local-Bridge/issues"
+  },
+  "homepage": "https://github.com/avivshaked/ChatGPT-Github-MCP-Local-Bridge#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
