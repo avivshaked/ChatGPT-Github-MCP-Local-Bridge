@@ -132,6 +132,7 @@ https://fluffy-panther-1234.ngrok-free.app/sse
 3. **Add Connector**
    - **Name:** `github-mcp`  
    - **MCP Server URL:** `https://<your-ngrok-subdomain>.ngrok-free.app/sse`  
+   - **Authentication**: None (No OAuth)
    - Trust it → **Create**
 
 ---
